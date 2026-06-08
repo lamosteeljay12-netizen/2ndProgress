@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eljay S. Lamoste | Portfolio</title>
+  <link rel="stylesheet" href="Style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- ======== NAVBAR ======== -->
+<nav id="navbar">
+  <div class="nav-logo">EL.</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+</nav>
+
+
+<!-- ======== SKILLS ======== -->
+<section id="skills">
+  <div class="section-inner">
+    <p class="section-label">What I Know</p>
+    <h2 class="section-title">Skills Gallery</h2>
+    <div class="gallery-grid">
+
+      <div class="gallery-item">
+        <div class="gallery-icon html"><i class="fa-brands fa-html5"></i></div>
+        <div class="gallery-info">
+          <div class="gallery-name">HTML5</div>
+          <div class="gallery-desc">Semantic webpage structure</div>
+          <div class="gallery-bar-wrap"><div class="gallery-bar" data-width="82"></div></div>
+        </div>
+        <div class="gallery-view-btn">82%</div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-icon css"><i class="fa-brands fa-css3-alt"></i></div>
+        <div class="gallery-info">
+          <div class="gallery-name">CSS3</div>
+          <div class="gallery-desc">Responsive &amp; modern design</div>
+          <div class="gallery-bar-wrap"><div class="gallery-bar" data-width="78"></div></div>
+        </div>
+        <div class="gallery-view-btn">78%</div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-icon js"><i class="fa-brands fa-js"></i></div>
+        <div class="gallery-info">
+          <div class="gallery-name">JavaScript</div>
+          <div class="gallery-desc">Interactive web features</div>
+          <div class="gallery-bar-wrap"><div class="gallery-bar" data-width="55"></div></div>
+        </div>
+        <div class="gallery-view-btn">55%</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ======== SUBSCRIBE ======== -->
+<section id="subscribe">
+  <div class="subscribe-inner">
+    <div class="subscribe-text">
+      <h3>Stay Connected</h3>
+      <p>Follow my journey as a developer — updates, projects &amp; more.</p>
+    </div>
+    <div class="subscribe-form">
+      <input type="text" id="subName" placeholder="Your Name">
+      <input type="email" id="subEmail" placeholder="Email Address">
+      <button class="btn-subscribe" id="subBtn">
+        <i class="fa-solid fa-paper-plane"></i> Subscribe
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ======== PROJECTS ======== -->
+<section id="projects">
+  <div class="section-inner">
+    <p class="section-label">My Works</p>
+    <h2 class="section-title">Projects</h2>
+
+    <div class="proj-slider-wrap">
+      <button class="proj-arrow" id="projPrev" aria-label="Previous project">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <div class="proj-track-outer">
+        <div class="proj-track" id="projTrack">
+
+          <div class="proj-card">
+            <div class="proj-card-icon"><i class="fa-solid fa-globe"></i></div>
+            <div class="proj-card-body">
+              <div class="proj-card-title">Adssu Announcement Board</div>
+              <div class="proj-card-desc">Interactive announcement board using HTML, CSS, and JavaScript.</div>
+              <a href="https://lamosteeljay12-netizen.github.io/Basic-JavaScript-Interaction-The-ASSCAT-Announcement-Board-/" target="_blank" class="proj-card-link">
+                <i class="fa-brands fa-github"></i> View Project
+              </a>
+            </div>
+          </div>
+
+          <div class="proj-card placeholder">
+            <div class="proj-card-icon"><i class="fa-solid fa-code"></i></div>
+            <div class="proj-card-body">
+              <div class="proj-card-title">Coming Soon</div>
+              <div class="proj-card-desc">More projects are in development. Stay tuned!</div>
+              <span class="proj-card-link muted"><i class="fa-solid fa-clock"></i> In Progress</span>
+            </div>
+          </div>
+
+          <div class="proj-card placeholder">
+            <div class="proj-card-icon"><i class="fa-solid fa-layer-group"></i></div>
+            <div class="proj-card-body">
+              <div class="proj-card-title">Future Project</div>
+              <div class="proj-card-desc">New ideas being explored in web development.</div>
+              <span class="proj-card-link muted"><i class="fa-solid fa-clock"></i> Planned</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <button class="proj-arrow" id="projNext" aria-label="Next project">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+    </div>
+    <div class="proj-dots" id="projDots"></div>
+  </div>
+</section>
+
+<!-- ======== CONTACT ======== -->
+<section id="contact">
+  <div class="section-inner contact-layout">
+
+    <div class="contact-profile">
+      <img src="pic.png" alt="Eljay" class="contact-avatar">
+      <blockquote>"I'm always open to new opportunities, collaborations, and learning experiences."</blockquote>
+      <div class="contact-name">Eljay S. Lamoste</div>
+      <div class="contact-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+
+    <div class="contact-form-wrap">
+      <p class="section-label">Reach Out</p>
+      <h2 class="section-title">Contact Me</h2>
+
+      <div class="form-group">
+        <label><i class="fa-solid fa-user"></i> Your Name</label>
+        <input type="text" id="contactName" placeholder="Enter your name">
+      </div>
+      <div class="form-group">
+        <label><i class="fa-solid fa-envelope"></i> Your Email</label>
+        <input type="email" id="contactEmail" placeholder="Enter your email">
+      </div>
+      <div class="form-group">
+        <label><i class="fa-solid fa-message"></i> Message</label>
+        <textarea id="contactMsg" placeholder="Write your message here..."></textarea>
+      </div>
+      <button class="btn-send" id="sendBtn">
+        <i class="fa-solid fa-paper-plane"></i> Send Message
+      </button>
+
+      <div class="social-links">
+        <a href="https://www.facebook.com/eljay.lamoste.2025" target="_blank" class="social-btn">
+          <i class="fa-brands fa-facebook"></i> Visit My Facebook
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ======== FOOTER ======== -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">EL.</div>
+    <p>© 2025 Eljay S. Lamoste · BSIT Student · Bayugan City</p>
+  </div>
+</footer>
+
+<script src="Script.js"></script>
+</body>
+</html>
